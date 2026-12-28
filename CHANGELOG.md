@@ -1,5 +1,9 @@
 ## CHANGELOG
 
+### v0.4.2 (2026-12-28)
+
+* Maintenance - Upgrade dependencies
+
 ### v0.4.1 (2025-02-22)
 
 * Maintenance - Upgrade dependencies
