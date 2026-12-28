@@ -1,6 +1,6 @@
 use crate::path::from_path::FromPath;
 use rand::distr::Alphanumeric;
-use rand::{rng, Rng};
+use rand::{rng, RngExt};
 use std::env;
 use std::iter;
 
