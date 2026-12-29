@@ -267,7 +267,7 @@ pub fn modify_file<T: AsPath + ?Sized>(
 /// use std::path::Path;
 ///
 /// fn main() {
-///     let file_path = "./target/__test/file_test/write_text_file/file.txt";
+///     let file_path = "./target/__test/file_test/read_text_file/file.txt";
 ///     let result = file::write_text_file(file_path, "some content");
 ///     assert!(result.is_ok());
 ///
@@ -390,7 +390,7 @@ pub fn delete<T: AsPath + ?Sized>(path: &T) -> FsIOResult<()> {
 /// use std::str;
 ///
 /// fn main() {
-///     let file_path = "./target/__test/file_test/delete_file/file.txt";
+///     let file_path = "./target/__test/file_test/delete_ignore_error_file/file.txt";
 ///     let result = file::ensure_exists(file_path);
 ///     assert!(result.is_ok());
 ///
